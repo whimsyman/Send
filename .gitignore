@@ -6,3 +6,4 @@ transfer-api/
 test-results/
 playwright-report/
 *.log
+supabase/.temp/
