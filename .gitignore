@@ -1,0 +1,8 @@
+node_modules/
+transfer-api/
+*.tar.gz
+.env*
+.local/
+test-results/
+playwright-report/
+*.log
